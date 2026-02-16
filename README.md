@@ -1,1 +1,1 @@
-# philosophy and research
+# Philosophy and Research
