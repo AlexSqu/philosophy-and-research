@@ -6,9 +6,9 @@ class SimpleClassCapabilities{
     }
 }
 
-fun main(){
-    SimpleClassCapabilities.num = 10
-    println(SimpleClassCapabilities.num)
-    SimpleClassCapabilities.num++
-    println(SimpleClassCapabilities.num)
-}
+//fun main(){
+//    SimpleClassCapabilities.num = 10
+//    println(SimpleClassCapabilities.num)
+//    SimpleClassCapabilities.num++
+//    println(SimpleClassCapabilities.num)
+//}
